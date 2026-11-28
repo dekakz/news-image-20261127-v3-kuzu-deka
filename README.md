@@ -1,8 +1,8 @@
 # The World in One Day — Friday 27 November 2026
 
-[![Bounty](https://make.fun/badge/news-image-20261127/dekakz/news-image-20261127-v3-kuzu-deka/bounty.svg)](https://make.fun/bounty/news-image-20261127)
-[![Rank](https://make.fun/badge/news-image-20261127/dekakz/news-image-20261127-v3-kuzu-deka/rank.svg)](https://make.fun/bounty/news-image-20261127)
-[![Reward](https://make.fun/badge/news-image-20261127/dekakz/news-image-20261127-v3-kuzu-deka/reward.svg)](https://make.fun/bounty/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/dekakz/news-image-20261127-v3-kuzu-deka/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/dekakz/news-image-20261127-v3-kuzu-deka/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 A one-page broadsheet of Friday 27 November 2026: **40 stories, 10 regions,
 23 fields, 13 drawn scenes** — every story first reported that day, dated,
